@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: sales-report-api
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.example.salesreportapi: DEBUG
+
+# Database configuration
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/sales_db
+    username: your_username
+    password: your_password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+# Additional properties can be added here as needed.
